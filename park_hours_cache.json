@@ -1,22 +1,28 @@
 {
   "parks": {
     "magic_kingdom": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "09:00",
-      "closes_at": "23:00",
+      "closes_at": "18:00",
       "selected_schedule_type": "OPERATING",
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-11-30T08:30:00-05:00",
-          "closingTime": "2026-11-30T09:00:00-05:00",
+          "openingTime": "2026-12-01T08:30:00-05:00",
+          "closingTime": "2026-12-01T09:00:00-05:00",
           "description": "Early Entry"
+        },
+        {
+          "type": "TICKETED_EVENT",
+          "openingTime": "2026-12-01T19:00:00-05:00",
+          "closingTime": "2026-12-02T00:00:00-05:00",
+          "description": "Special Ticketed Event"
         }
       ],
       "raw": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "type": "OPERATING",
         "purchases": [
           {
@@ -24,9 +30,9 @@
             "name": "Lightning Lane for Seven Dwarfs Mine Train",
             "type": "ATTRACTION",
             "price": {
-              "amount": 1600,
+              "amount": 1500,
               "currency": "USD",
-              "formatted": "$16.00"
+              "formatted": "$15.00"
             },
             "available": false
           },
@@ -35,9 +41,9 @@
             "name": "Lightning Lane for TRON Lightcycle / Run",
             "type": "ATTRACTION",
             "price": {
-              "amount": 2400,
+              "amount": 2300,
               "currency": "USD",
-              "formatted": "$24.00"
+              "formatted": "$23.00"
             },
             "available": false
           },
@@ -46,19 +52,30 @@
             "name": "Lightning Lane Multi Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 3900,
+              "amount": 3700,
               "currency": "USD",
-              "formatted": "$39.00"
+              "formatted": "$37.00"
+            },
+            "available": true
+          },
+          {
+            "id": "premierpass_80007944",
+            "name": "Lightning Lane Premier Pass",
+            "type": "PACKAGE",
+            "price": {
+              "amount": 41900,
+              "currency": "USD",
+              "formatted": "$419.00"
             },
             "available": true
           }
         ],
-        "closingTime": "2026-11-30T23:00:00-05:00",
-        "openingTime": "2026-11-30T09:00:00-05:00"
+        "closingTime": "2026-12-01T18:00:00-05:00",
+        "openingTime": "2026-12-01T09:00:00-05:00"
       }
     },
     "epcot": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "09:00",
@@ -67,19 +84,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-11-30T08:30:00-05:00",
-          "closingTime": "2026-11-30T09:00:00-05:00",
+          "openingTime": "2026-12-01T08:30:00-05:00",
+          "closingTime": "2026-12-01T09:00:00-05:00",
           "description": "Early Entry"
-        },
-        {
-          "type": "TICKETED_EVENT",
-          "openingTime": "2026-11-30T21:00:00-05:00",
-          "closingTime": "2026-11-30T23:00:00-05:00",
-          "description": "Extended Evening"
         }
       ],
       "raw": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "type": "OPERATING",
         "purchases": [
           {
@@ -87,9 +98,9 @@
             "name": "Lightning Lane for Guardians of the Galaxy: Cosmic Rewind",
             "type": "ATTRACTION",
             "price": {
-              "amount": 2500,
+              "amount": 2300,
               "currency": "USD",
-              "formatted": "$25.00"
+              "formatted": "$23.00"
             },
             "available": false
           },
@@ -116,12 +127,12 @@
             "available": true
           }
         ],
-        "closingTime": "2026-11-30T21:00:00-05:00",
-        "openingTime": "2026-11-30T09:00:00-05:00"
+        "closingTime": "2026-12-01T21:00:00-05:00",
+        "openingTime": "2026-12-01T09:00:00-05:00"
       }
     },
     "hollywood_studios": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "09:00",
@@ -130,13 +141,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-11-30T08:30:00-05:00",
-          "closingTime": "2026-11-30T09:00:00-05:00",
+          "openingTime": "2026-12-01T08:30:00-05:00",
+          "closingTime": "2026-12-01T09:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "type": "OPERATING",
         "purchases": [
           {
@@ -148,7 +159,7 @@
               "currency": "USD",
               "formatted": "$25.00"
             },
-            "available": false
+            "available": true
           },
           {
             "id": "lightninglanemultipass_80007998",
@@ -166,19 +177,19 @@
             "name": "Lightning Lane Premier Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 33900,
+              "amount": 32900,
               "currency": "USD",
-              "formatted": "$339.00"
+              "formatted": "$329.00"
             },
             "available": true
           }
         ],
-        "closingTime": "2026-11-30T21:00:00-05:00",
-        "openingTime": "2026-11-30T09:00:00-05:00"
+        "closingTime": "2026-12-01T21:00:00-05:00",
+        "openingTime": "2026-12-01T09:00:00-05:00"
       }
     },
     "animal_kingdom": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "08:00",
@@ -187,19 +198,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-11-30T07:30:00-05:00",
-          "closingTime": "2026-11-30T08:00:00-05:00",
+          "openingTime": "2026-12-01T07:30:00-05:00",
+          "closingTime": "2026-12-01T08:00:00-05:00",
           "description": "Early Entry"
-        },
-        {
-          "type": "TICKETED_EVENT",
-          "openingTime": "2026-11-30T19:00:00-05:00",
-          "closingTime": "2026-11-30T22:00:00-05:00",
-          "description": "Special Ticketed Event"
         }
       ],
       "raw": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "type": "OPERATING",
         "purchases": [
           {
@@ -207,9 +212,9 @@
             "name": "Lightning Lane for Avatar Flight of Passage",
             "type": "ATTRACTION",
             "price": {
-              "amount": 1900,
+              "amount": 1800,
               "currency": "USD",
-              "formatted": "$19.00"
+              "formatted": "$18.00"
             },
             "available": true
           },
@@ -218,9 +223,9 @@
             "name": "Lightning Lane Multi Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 2200,
+              "amount": 2500,
               "currency": "USD",
-              "formatted": "$22.00"
+              "formatted": "$25.00"
             },
             "available": true
           },
@@ -229,20 +234,20 @@
             "name": "Lightning Lane Premier Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 17900,
+              "amount": 15900,
               "currency": "USD",
-              "formatted": "$179.00"
+              "formatted": "$159.00"
             },
             "available": true
           }
         ],
-        "closingTime": "2026-11-30T18:00:00-05:00",
-        "openingTime": "2026-11-30T08:00:00-05:00"
+        "closingTime": "2026-12-01T18:00:00-05:00",
+        "openingTime": "2026-12-01T08:00:00-05:00"
       }
     }
   },
   "special_events_extend_monitoring": false,
-  "generated_at": "2026-11-30T14:42:54Z",
+  "generated_at": "2026-12-01T06:18:26Z",
   "source_url": "https://api.themeparks.wiki/v1/destinations | not_needed",
   "timezone": "America/New_York",
   "last_fetch_status": "ok",
