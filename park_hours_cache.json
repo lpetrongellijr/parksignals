@@ -34,7 +34,7 @@
               "currency": "USD",
               "formatted": "$15.00"
             },
-            "available": false
+            "available": true
           },
           {
             "id": "lightninglane_411504498",
@@ -55,17 +55,6 @@
               "amount": 3500,
               "currency": "USD",
               "formatted": "$35.00"
-            },
-            "available": true
-          },
-          {
-            "id": "premierpass_80007944",
-            "name": "Lightning Lane Premier Pass",
-            "type": "PACKAGE",
-            "price": {
-              "amount": 41900,
-              "currency": "USD",
-              "formatted": "$419.00"
             },
             "available": true
           }
@@ -102,7 +91,7 @@
               "currency": "USD",
               "formatted": "$23.00"
             },
-            "available": false
+            "available": true
           },
           {
             "id": "lightninglanemultipass_80007838",
@@ -112,17 +101,6 @@
               "amount": 2600,
               "currency": "USD",
               "formatted": "$26.00"
-            },
-            "available": true
-          },
-          {
-            "id": "premierpass_80007838",
-            "name": "Lightning Lane Premier Pass",
-            "type": "PACKAGE",
-            "price": {
-              "amount": 24900,
-              "currency": "USD",
-              "formatted": "$249.00"
             },
             "available": true
           }
@@ -171,17 +149,6 @@
               "formatted": "$27.00"
             },
             "available": true
-          },
-          {
-            "id": "premierpass_80007998",
-            "name": "Lightning Lane Premier Pass",
-            "type": "PACKAGE",
-            "price": {
-              "amount": 33900,
-              "currency": "USD",
-              "formatted": "$339.00"
-            },
-            "available": true
           }
         ],
         "closingTime": "2026-12-15T21:00:00-05:00",
@@ -228,17 +195,6 @@
               "formatted": "$25.00"
             },
             "available": true
-          },
-          {
-            "id": "premierpass_80007823",
-            "name": "Lightning Lane Premier Pass",
-            "type": "PACKAGE",
-            "price": {
-              "amount": 15900,
-              "currency": "USD",
-              "formatted": "$159.00"
-            },
-            "available": true
           }
         ],
         "closingTime": "2026-12-15T19:00:00-05:00",
@@ -247,7 +203,7 @@
     }
   },
   "special_events_extend_monitoring": false,
-  "generated_at": "2026-12-15T07:13:19Z",
+  "generated_at": "2026-12-16T04:39:17Z",
   "source_url": "https://api.themeparks.wiki/v1/destinations | not_needed",
   "timezone": "America/New_York",
   "last_fetch_status": "ok",
