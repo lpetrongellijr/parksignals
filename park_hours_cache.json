@@ -1,7 +1,7 @@
 {
   "parks": {
     "magic_kingdom": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "08:00",
@@ -10,19 +10,19 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-17T07:30:00-05:00",
-          "closingTime": "2026-12-17T08:00:00-05:00",
+          "openingTime": "2026-12-18T07:30:00-05:00",
+          "closingTime": "2026-12-18T08:00:00-05:00",
           "description": "Early Entry"
         },
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-17T19:00:00-05:00",
-          "closingTime": "2026-12-18T00:00:00-05:00",
+          "openingTime": "2026-12-18T19:00:00-05:00",
+          "closingTime": "2026-12-19T00:00:00-05:00",
           "description": "Special Ticketed Event"
         }
       ],
       "raw": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "type": "OPERATING",
         "purchases": [
           {
@@ -30,9 +30,9 @@
             "name": "Lightning Lane for Seven Dwarfs Mine Train",
             "type": "ATTRACTION",
             "price": {
-              "amount": 1600,
+              "amount": 1800,
               "currency": "USD",
-              "formatted": "$16.00"
+              "formatted": "$18.00"
             },
             "available": false
           },
@@ -59,12 +59,12 @@
             "available": true
           }
         ],
-        "closingTime": "2026-12-17T18:00:00-05:00",
-        "openingTime": "2026-12-17T08:00:00-05:00"
+        "closingTime": "2026-12-18T18:00:00-05:00",
+        "openingTime": "2026-12-18T08:00:00-05:00"
       }
     },
     "epcot": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "09:00",
@@ -73,13 +73,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-17T08:30:00-05:00",
-          "closingTime": "2026-12-17T09:00:00-05:00",
+          "openingTime": "2026-12-18T08:30:00-05:00",
+          "closingTime": "2026-12-18T09:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "type": "OPERATING",
         "purchases": [
           {
@@ -98,45 +98,34 @@
             "name": "Lightning Lane Multi Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 2600,
+              "amount": 3200,
               "currency": "USD",
-              "formatted": "$26.00"
-            },
-            "available": true
-          },
-          {
-            "id": "premierpass_80007838",
-            "name": "Lightning Lane Premier Pass",
-            "type": "PACKAGE",
-            "price": {
-              "amount": 24900,
-              "currency": "USD",
-              "formatted": "$249.00"
+              "formatted": "$32.00"
             },
             "available": true
           }
         ],
-        "closingTime": "2026-12-17T21:00:00-05:00",
-        "openingTime": "2026-12-17T09:00:00-05:00"
+        "closingTime": "2026-12-18T21:00:00-05:00",
+        "openingTime": "2026-12-18T09:00:00-05:00"
       }
     },
     "hollywood_studios": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
-      "opens_at": "09:00",
+      "opens_at": "08:30",
       "closes_at": "21:00",
       "selected_schedule_type": "OPERATING",
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-17T08:30:00-05:00",
-          "closingTime": "2026-12-17T09:00:00-05:00",
+          "openingTime": "2026-12-18T08:00:00-05:00",
+          "closingTime": "2026-12-18T08:30:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "type": "OPERATING",
         "purchases": [
           {
@@ -144,56 +133,45 @@
             "name": "Lightning Lane for Star Wars: Rise of the Resistance",
             "type": "ATTRACTION",
             "price": {
-              "amount": 2400,
+              "amount": 2500,
               "currency": "USD",
-              "formatted": "$24.00"
+              "formatted": "$25.00"
             },
-            "available": true
+            "available": false
           },
           {
             "id": "lightninglanemultipass_80007998",
             "name": "Lightning Lane Multi Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 2700,
+              "amount": 3200,
               "currency": "USD",
-              "formatted": "$27.00"
-            },
-            "available": true
-          },
-          {
-            "id": "premierpass_80007998",
-            "name": "Lightning Lane Premier Pass",
-            "type": "PACKAGE",
-            "price": {
-              "amount": 33900,
-              "currency": "USD",
-              "formatted": "$339.00"
+              "formatted": "$32.00"
             },
             "available": true
           }
         ],
-        "closingTime": "2026-12-17T21:00:00-05:00",
-        "openingTime": "2026-12-17T09:00:00-05:00"
+        "closingTime": "2026-12-18T21:00:00-05:00",
+        "openingTime": "2026-12-18T08:30:00-05:00"
       }
     },
     "animal_kingdom": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "08:00",
-      "closes_at": "19:00",
+      "closes_at": "20:00",
       "selected_schedule_type": "OPERATING",
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-17T07:30:00-05:00",
-          "closingTime": "2026-12-17T08:00:00-05:00",
+          "openingTime": "2026-12-18T07:30:00-05:00",
+          "closingTime": "2026-12-18T08:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "type": "OPERATING",
         "purchases": [
           {
@@ -201,9 +179,9 @@
             "name": "Lightning Lane for Avatar Flight of Passage",
             "type": "ATTRACTION",
             "price": {
-              "amount": 1900,
+              "amount": 2000,
               "currency": "USD",
-              "formatted": "$19.00"
+              "formatted": "$20.00"
             },
             "available": true
           },
@@ -212,20 +190,31 @@
             "name": "Lightning Lane Multi Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 2200,
+              "amount": 2500,
               "currency": "USD",
-              "formatted": "$22.00"
+              "formatted": "$25.00"
+            },
+            "available": true
+          },
+          {
+            "id": "premierpass_80007823",
+            "name": "Lightning Lane Premier Pass",
+            "type": "PACKAGE",
+            "price": {
+              "amount": 17900,
+              "currency": "USD",
+              "formatted": "$179.00"
             },
             "available": true
           }
         ],
-        "closingTime": "2026-12-17T19:00:00-05:00",
-        "openingTime": "2026-12-17T08:00:00-05:00"
+        "closingTime": "2026-12-18T20:00:00-05:00",
+        "openingTime": "2026-12-18T08:00:00-05:00"
       }
     }
   },
   "special_events_extend_monitoring": false,
-  "generated_at": "2026-12-18T01:06:45Z",
+  "generated_at": "2026-12-18T10:12:06Z",
   "source_url": "https://api.themeparks.wiki/v1/destinations | not_needed",
   "timezone": "America/New_York",
   "last_fetch_status": "ok",
