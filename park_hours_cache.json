@@ -1,7 +1,7 @@
 {
   "parks": {
     "magic_kingdom": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "08:00",
@@ -10,13 +10,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-28T07:30:00-05:00",
-          "closingTime": "2026-12-28T08:00:00-05:00",
+          "openingTime": "2026-12-29T07:30:00-05:00",
+          "closingTime": "2026-12-29T08:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "type": "OPERATING",
         "purchases": [
           {
@@ -53,12 +53,12 @@
             "available": true
           }
         ],
-        "closingTime": "2026-12-28T23:00:00-05:00",
-        "openingTime": "2026-12-28T08:00:00-05:00"
+        "closingTime": "2026-12-29T23:00:00-05:00",
+        "openingTime": "2026-12-29T08:00:00-05:00"
       }
     },
     "epcot": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "09:00",
@@ -67,19 +67,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-28T08:30:00-05:00",
-          "closingTime": "2026-12-28T09:00:00-05:00",
+          "openingTime": "2026-12-29T08:30:00-05:00",
+          "closingTime": "2026-12-29T09:00:00-05:00",
           "description": "Early Entry"
-        },
-        {
-          "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-28T21:00:00-05:00",
-          "closingTime": "2026-12-28T23:00:00-05:00",
-          "description": "Extended Evening"
         }
       ],
       "raw": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "type": "OPERATING",
         "purchases": [
           {
@@ -105,12 +99,12 @@
             "available": false
           }
         ],
-        "closingTime": "2026-12-28T21:00:00-05:00",
-        "openingTime": "2026-12-28T09:00:00-05:00"
+        "closingTime": "2026-12-29T21:00:00-05:00",
+        "openingTime": "2026-12-29T09:00:00-05:00"
       }
     },
     "hollywood_studios": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "08:30",
@@ -119,13 +113,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-28T08:00:00-05:00",
-          "closingTime": "2026-12-28T08:30:00-05:00",
+          "openingTime": "2026-12-29T08:00:00-05:00",
+          "closingTime": "2026-12-29T08:30:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "type": "OPERATING",
         "purchases": [
           {
@@ -151,12 +145,12 @@
             "available": false
           }
         ],
-        "closingTime": "2026-12-28T21:00:00-05:00",
-        "openingTime": "2026-12-28T08:30:00-05:00"
+        "closingTime": "2026-12-29T21:00:00-05:00",
+        "openingTime": "2026-12-29T08:30:00-05:00"
       }
     },
     "animal_kingdom": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "08:00",
@@ -165,13 +159,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-28T07:30:00-05:00",
-          "closingTime": "2026-12-28T08:00:00-05:00",
+          "openingTime": "2026-12-29T07:30:00-05:00",
+          "closingTime": "2026-12-29T08:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "type": "OPERATING",
         "purchases": [
           {
@@ -190,20 +184,20 @@
             "name": "Lightning Lane Multi Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 3200,
+              "amount": 3500,
               "currency": "USD",
-              "formatted": "$32.00"
+              "formatted": "$35.00"
             },
             "available": true
           }
         ],
-        "closingTime": "2026-12-28T20:00:00-05:00",
-        "openingTime": "2026-12-28T08:00:00-05:00"
+        "closingTime": "2026-12-29T20:00:00-05:00",
+        "openingTime": "2026-12-29T08:00:00-05:00"
       }
     }
   },
   "special_events_extend_monitoring": false,
-  "generated_at": "2026-12-29T00:23:37Z",
+  "generated_at": "2026-12-29T11:51:27Z",
   "source_url": "https://api.themeparks.wiki/v1/destinations | not_needed",
   "timezone": "America/New_York",
   "last_fetch_status": "ok",
