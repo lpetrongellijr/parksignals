@@ -1,22 +1,22 @@
 {
   "parks": {
     "magic_kingdom": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "08:00",
-      "closes_at": "23:00",
+      "closes_at": "00:00",
       "selected_schedule_type": "OPERATING",
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-29T07:30:00-05:00",
-          "closingTime": "2026-12-29T08:00:00-05:00",
+          "openingTime": "2026-12-30T07:30:00-05:00",
+          "closingTime": "2026-12-30T08:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "type": "OPERATING",
         "purchases": [
           {
@@ -53,12 +53,12 @@
             "available": true
           }
         ],
-        "closingTime": "2026-12-29T23:00:00-05:00",
-        "openingTime": "2026-12-29T08:00:00-05:00"
+        "closingTime": "2026-12-31T00:00:00-05:00",
+        "openingTime": "2026-12-30T08:00:00-05:00"
       }
     },
     "epcot": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "09:00",
@@ -67,13 +67,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-29T08:30:00-05:00",
-          "closingTime": "2026-12-29T09:00:00-05:00",
+          "openingTime": "2026-12-30T08:30:00-05:00",
+          "closingTime": "2026-12-30T09:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "type": "OPERATING",
         "purchases": [
           {
@@ -99,12 +99,12 @@
             "available": false
           }
         ],
-        "closingTime": "2026-12-29T21:00:00-05:00",
-        "openingTime": "2026-12-29T09:00:00-05:00"
+        "closingTime": "2026-12-30T21:00:00-05:00",
+        "openingTime": "2026-12-30T09:00:00-05:00"
       }
     },
     "hollywood_studios": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "08:30",
@@ -113,13 +113,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-29T08:00:00-05:00",
-          "closingTime": "2026-12-29T08:30:00-05:00",
+          "openingTime": "2026-12-30T08:00:00-05:00",
+          "closingTime": "2026-12-30T08:30:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "type": "OPERATING",
         "purchases": [
           {
@@ -142,15 +142,15 @@
               "currency": "USD",
               "formatted": "$39.00"
             },
-            "available": false
+            "available": true
           }
         ],
-        "closingTime": "2026-12-29T21:00:00-05:00",
-        "openingTime": "2026-12-29T08:30:00-05:00"
+        "closingTime": "2026-12-30T21:00:00-05:00",
+        "openingTime": "2026-12-30T08:30:00-05:00"
       }
     },
     "animal_kingdom": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "08:00",
@@ -159,13 +159,19 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-29T07:30:00-05:00",
-          "closingTime": "2026-12-29T08:00:00-05:00",
+          "openingTime": "2026-12-30T07:30:00-05:00",
+          "closingTime": "2026-12-30T08:00:00-05:00",
           "description": "Early Entry"
+        },
+        {
+          "type": "TICKETED_EVENT",
+          "openingTime": "2026-12-30T20:00:00-05:00",
+          "closingTime": "2026-12-30T22:00:00-05:00",
+          "description": "Extended Evening"
         }
       ],
       "raw": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "type": "OPERATING",
         "purchases": [
           {
@@ -188,16 +194,16 @@
               "currency": "USD",
               "formatted": "$35.00"
             },
-            "available": false
+            "available": true
           }
         ],
-        "closingTime": "2026-12-29T20:00:00-05:00",
-        "openingTime": "2026-12-29T08:00:00-05:00"
+        "closingTime": "2026-12-30T20:00:00-05:00",
+        "openingTime": "2026-12-30T08:00:00-05:00"
       }
     }
   },
   "special_events_extend_monitoring": false,
-  "generated_at": "2026-12-30T02:24:08Z",
+  "generated_at": "2026-12-30T11:27:31Z",
   "source_url": "https://api.themeparks.wiki/v1/destinations | not_needed",
   "timezone": "America/New_York",
   "last_fetch_status": "ok",
