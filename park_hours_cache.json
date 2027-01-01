@@ -1,22 +1,22 @@
 {
   "parks": {
     "magic_kingdom": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
-      "opens_at": "08:00",
-      "closes_at": "01:00",
+      "opens_at": "09:00",
+      "closes_at": "23:00",
       "selected_schedule_type": "OPERATING",
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-31T07:30:00-05:00",
-          "closingTime": "2026-12-31T08:00:00-05:00",
+          "openingTime": "2027-01-01T08:30:00-05:00",
+          "closingTime": "2027-01-01T09:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "type": "OPERATING",
         "purchases": [
           {
@@ -46,34 +46,34 @@
             "name": "Lightning Lane Multi Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 4500,
+              "amount": 4200,
               "currency": "USD",
-              "formatted": "$45.00"
+              "formatted": "$42.00"
             },
             "available": true
           }
         ],
-        "closingTime": "2027-01-01T01:00:00-05:00",
-        "openingTime": "2026-12-31T08:00:00-05:00"
+        "closingTime": "2027-01-01T23:00:00-05:00",
+        "openingTime": "2027-01-01T09:00:00-05:00"
       }
     },
     "epcot": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "09:00",
-      "closes_at": "01:00",
+      "closes_at": "21:00",
       "selected_schedule_type": "OPERATING",
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-31T08:30:00-05:00",
-          "closingTime": "2026-12-31T09:00:00-05:00",
+          "openingTime": "2027-01-01T08:30:00-05:00",
+          "closingTime": "2027-01-01T09:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "type": "OPERATING",
         "purchases": [
           {
@@ -92,34 +92,34 @@
             "name": "Lightning Lane Multi Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 3700,
+              "amount": 3200,
               "currency": "USD",
-              "formatted": "$37.00"
+              "formatted": "$32.00"
             },
             "available": false
           }
         ],
-        "closingTime": "2027-01-01T01:00:00-05:00",
-        "openingTime": "2026-12-31T09:00:00-05:00"
+        "closingTime": "2027-01-01T21:00:00-05:00",
+        "openingTime": "2027-01-01T09:00:00-05:00"
       }
     },
     "hollywood_studios": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "09:00",
-      "closes_at": "00:00",
+      "closes_at": "21:00",
       "selected_schedule_type": "OPERATING",
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-31T08:30:00-05:00",
-          "closingTime": "2026-12-31T09:00:00-05:00",
+          "openingTime": "2027-01-01T08:30:00-05:00",
+          "closingTime": "2027-01-01T09:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "type": "OPERATING",
         "purchases": [
           {
@@ -138,19 +138,19 @@
             "name": "Lightning Lane Multi Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 3900,
+              "amount": 3700,
               "currency": "USD",
-              "formatted": "$39.00"
+              "formatted": "$37.00"
             },
             "available": true
           }
         ],
-        "closingTime": "2027-01-01T00:00:00-05:00",
-        "openingTime": "2026-12-31T09:00:00-05:00"
+        "closingTime": "2027-01-01T21:00:00-05:00",
+        "openingTime": "2027-01-01T09:00:00-05:00"
       }
     },
     "animal_kingdom": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "themeparks_wiki",
       "timezone": "America/New_York",
       "opens_at": "08:00",
@@ -159,13 +159,13 @@
       "ignored_schedule_entries": [
         {
           "type": "TICKETED_EVENT",
-          "openingTime": "2026-12-31T07:30:00-05:00",
-          "closingTime": "2026-12-31T08:00:00-05:00",
+          "openingTime": "2027-01-01T07:30:00-05:00",
+          "closingTime": "2027-01-01T08:00:00-05:00",
           "description": "Early Entry"
         }
       ],
       "raw": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "type": "OPERATING",
         "purchases": [
           {
@@ -177,27 +177,27 @@
               "currency": "USD",
               "formatted": "$20.00"
             },
-            "available": true
+            "available": false
           },
           {
             "id": "lightninglanemultipass_80007823",
             "name": "Lightning Lane Multi Pass",
             "type": "PACKAGE",
             "price": {
-              "amount": 2900,
+              "amount": 2500,
               "currency": "USD",
-              "formatted": "$29.00"
+              "formatted": "$25.00"
             },
             "available": true
           }
         ],
-        "closingTime": "2026-12-31T20:00:00-05:00",
-        "openingTime": "2026-12-31T08:00:00-05:00"
+        "closingTime": "2027-01-01T20:00:00-05:00",
+        "openingTime": "2027-01-01T08:00:00-05:00"
       }
     }
   },
   "special_events_extend_monitoring": false,
-  "generated_at": "2027-01-01T02:20:36Z",
+  "generated_at": "2027-01-01T11:57:54Z",
   "source_url": "https://api.themeparks.wiki/v1/destinations | not_needed",
   "timezone": "America/New_York",
   "last_fetch_status": "ok",
